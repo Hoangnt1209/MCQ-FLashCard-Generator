@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+:root {
+  color-scheme: light;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  @apply min-h-screen bg-transparent text-slate-900 antialiased overflow-x-hidden overflow-y-hidden transition-colors duration-200 dark:bg-midnight-950 dark:text-midnight-50;
+}
+
+#root {
+  @apply min-h-screen;
+}
+
+@layer base {
+  :root.dark {
+    color-scheme: dark;
+  }
+}
