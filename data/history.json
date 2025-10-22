@@ -1,0 +1,734 @@
+[
+  {
+    "prompt": "ýes",
+    "timestamp": "2025-10-22 09:55:05",
+    "num_items": 5,
+    "collections": [
+      "MO_PHOI_-_NGUYEN_TRAN_THANH_NHI_-_CDD49_-_FILE_IN"
+    ],
+    "mcq": [
+      {
+        "question": "Từ ruột giữa (midgut) sẽ phát triển thành những cơ quan nào của hệ tiêu hóa?",
+        "options": [
+          "A. Đoạn xa của tá tràng, hỗng tràng, hồi tràng, manh tràng, ruột thừa, kết tràng lên và 2/3 phải kết tràng ngang.",
+          "B. Thực quản, dạ dày, tá tràng đoạn gần, gan, tụy, đường mật.",
+          "C. Kết tràng trái, kết tràng sigma, trực tràng và phần trên ống hậu môn.",
+          "D. Toàn bộ ruột non và ruột già."
+        ],
+        "correct": "A. Đoạn xa của tá tràng, hỗng tràng, hồi tràng, manh tràng, ruột thừa, kết tràng lên và 2/3 phải kết tràng ngang.",
+        "explanation": "Theo mục 2.2.2. Ruột giữa: 'Từ ruột giữa sẽ phát triển thành đoạn xa của tá tràng, hỗng tràng, hồi tràng, manh tràng, ruột thừa, kết tràng lên và 2/3 phải kết tràng ngang.'"
+      },
+      {
+        "question": "Đặc điểm nổi bật của ruột giữa là tạo thành quai ruột nguyên phát. Quai ruột này thoát vị tạm thời ra ngoài ổ bụng qua cuống rốn ở tuần thứ 6 và sau đó xoay bao nhiêu độ theo chiều nào?",
+        "options": [
+          "A. Xoay 90° cùng chiều kim đồng hồ.",
+          "B. Xoay 180° ngược chiều kim đồng hồ.",
+          "C. Xoay 270° ngược chiều kim đồng hồ.",
+          "D. Xoay 360° cùng chiều kim đồng hồ."
+        ],
+        "correct": "C. Xoay 270° ngược chiều kim đồng hồ.",
+        "explanation": "Theo mục 2.2.2. Ruột giữa: 'Đặc điểm nổi bật của ruột giữa là tạo thành quai ruột nguyên phát, thoát vị tạm thời ra ngoài ổ bụng qua cuống rốn ở tuần thứ 6, rồi sau đó xoay 270° ngược chiều kim đồng hồ quanh trục động mạch mạc treo tràng trên trước khi trở về ổ bụng vào tuần thứ 10.'"
+      },
+      {
+        "question": "Theo tài liệu, quá trình thoát vị tạm thời của quai ruột nguyên phát ra ngoài ổ bụng qua cuống rốn xảy ra vào tuần thứ mấy của thai kỳ?",
+        "options": [
+          "A. Tuần thứ 4.",
+          "B. Tuần thứ 6.",
+          "C. Tuần thứ 8.",
+          "D. Tuần thứ 10."
+        ],
+        "correct": "B. Tuần thứ 6.",
+        "explanation": "Theo mục 2.2.2. Ruột giữa: 'Đặc điểm nổi bật của ruột giữa là tạo thành quai ruột nguyên phát, thoát vị tạm thời ra ngoài ổ bụng qua cuống rốn ở tuần thứ 6, rồi sau đó xoay 270° ngược chiều kim đồng hồ quanh trục động mạch mạc treo tràng trên trước khi trở về ổ bụng vào tuần thứ 10.'"
+      },
+      {
+        "question": "Ruột sau (hindgut) kéo dài từ đâu đến đâu và phát triển thành những cấu trúc nào của hệ tiêu hóa?",
+        "options": [
+          "A. Kéo dài từ 1/3 phải kết tràng ngang đến trực tràng, phát triển thành manh tràng và ruột thừa.",
+          "B. Kéo dài từ dạ dày đến tá tràng, phát triển thành thực quản và dạ dày.",
+          "C. Kéo dài từ 1/3 trái kết tràng ngang đến đoạn trên của ống hậu môn, phát triển thành kết tràng trái, kết tràng sigma, trực tràng và phần trên ống hậu môn.",
+          "D. Kéo dài từ tá tràng đến hồi tràng, phát triển thành hỗng tràng và hồi tràng."
+        ],
+        "correct": "C. Kéo dài từ 1/3 trái kết tràng ngang đến đoạn trên của ống hậu môn, phát triển thành kết tràng trái, kết tràng sigma, trực tràng và phần trên ống hậu môn.",
+        "explanation": "Theo mục 2.2.3. Ruột sau: 'Kéo dài từ 1/3 trái kết tràng ngang đến đoạn trên của ống hậu môn. Từ ruột sau phát triển thành kết tràng trái, kết tràng sigma, trực tràng và phần trên ống hậu môn.'"
+      },
+      {
+        "question": "Theo thông tin trong tài liệu, giảng viên hướng dẫn của sinh viên Nguyễn Thị Thanh Nhi là ai?",
+        "options": [
+          "A. TS. Nguyễn Cao Cường.",
+          "B. TS. Trần Văn A.",
+          "C. PGS. Lê Thị B.",
+          "D. Không có thông tin cụ thể."
+        ],
+        "correct": "A. TS. Nguyễn Cao Cường.",
+        "explanation": "Trong phần 'NHẬN XÉT CỦA GIÁO VIÊN HƯỚNG DẪN', dưới chữ ký của Giảng viên hướng dẫn có ghi 'TS. Nguyễn Cao Cường'."
+      }
+    ],
+    "flashcard": [
+      {
+        "question": "Ruột giữa (Midgut) phát triển thành những cấu trúc nào dưới đây?",
+        "options": [
+          "A. Hỗng tràng, hồi tràng, kết tràng lên, 2/3 phải kết tràng ngang.",
+          "B. Thực quản, dạ dày, tá tràng đoạn gần, gan, tụy.",
+          "C. Kết tràng trái, kết tràng sigma, trực tràng, phần trên ống hậu môn.",
+          "D. Thanh quản, khí quản, phổi."
+        ],
+        "correct": "A. Hỗng tràng, hồi tràng, kết tràng lên, 2/3 phải kết tràng ngang.",
+        "explanation": "Từ ruột giữa sẽ phát triển thành đoạn xa của tá tràng, hỗng tràng, hồi tràng, manh tràng, ruột thừa, kết tràng lên và 2/3 phải kết tràng ngang."
+      },
+      {
+        "question": "Quá trình xoay của quai ruột nguyên phát từ ruột giữa diễn ra như thế nào?",
+        "options": [
+          "A. Xoay 180° cùng chiều kim đồng hồ quanh trục động mạch mạc treo tràng dưới.",
+          "B. Xoay 270° ngược chiều kim đồng hồ quanh trục động mạch mạc treo tràng trên.",
+          "C. Xoay 90° cùng chiều kim đồng hồ quanh trục tĩnh mạch cửa.",
+          "D. Không có quá trình xoay nào diễn ra."
+        ],
+        "correct": "B. Xoay 270° ngược chiều kim đồng hồ quanh trục động mạch mạc treo tràng trên.",
+        "explanation": "Đặc điểm nổi bật của ruột giữa là tạo thành quai ruột nguyên phát, sau đó xoay 270° ngược chiều kim đồng hồ quanh trục động mạch mạc treo tràng trên."
+      },
+      {
+        "question": "Quai ruột nguyên phát từ ruột giữa thoát vị tạm thời ra ngoài ổ bụng và trở về ổ bụng vào các tuần thứ mấy?",
+        "options": [
+          "A. Thoát vị tuần thứ 4, trở về tuần thứ 8.",
+          "B. Thoát vị tuần thứ 6, trở về tuần thứ 10.",
+          "C. Thoát vị tuần thứ 8, trở về tuần thứ 12.",
+          "D. Thoát vị tuần thứ 10, trở về tuần thứ 14."
+        ],
+        "correct": "B. Thoát vị tuần thứ 6, trở về tuần thứ 10.",
+        "explanation": "Quai ruột nguyên phát thoát vị tạm thời ra ngoài ổ bụng qua cuống rốn ở tuần thứ 6, rồi sau đó trở về ổ bụng vào tuần thứ 10."
+      },
+      {
+        "question": "Dị tật nào có thể xảy ra nếu quá trình xoay của ruột giữa bất thường?",
+        "options": [
+          "A. Hẹp môn vị bẩm sinh.",
+          "B. Ruột quay bất toàn, xoắn ruột, thoát vị rốn bẩm sinh.",
+          "C. Tắc ruột do bã thức ăn.",
+          "D. Viêm ruột thừa cấp."
+        ],
+        "correct": "B. Ruột quay bất toàn, xoắn ruột, thoát vị rốn bẩm sinh.",
+        "explanation": "Nếu quá trình xoay bất thường có thể dẫn đến dị tật như ruột quay bất toàn, xoắn ruột hay thoát vị rốn bẩm sinh."
+      },
+      {
+        "question": "Ruột sau (Hindgut) kéo dài từ đâu và phát triển thành những cấu trúc nào?",
+        "options": [
+          "A. Kéo dài từ 1/3 phải kết tràng ngang đến đoạn dưới của ống hậu môn, phát triển thành manh tràng và ruột thừa.",
+          "B. Kéo dài từ thực quản đến tá tràng đoạn gần, phát triển thành dạ dày và tụy.",
+          "C. Kéo dài từ 1/3 trái kết tràng ngang đến đoạn trên của ống hậu môn, phát triển thành kết tràng trái, kết tràng sigma, trực tràng và phần trên ống hậu môn.",
+          "D. Kéo dài từ đoạn xa của tá tràng đến hồi tràng, phát triển thành hỗng tràng và hồi tràng."
+        ],
+        "correct": "C. Kéo dài từ 1/3 trái kết tràng ngang đến đoạn trên của ống hậu môn, phát triển thành kết tràng trái, kết tràng sigma, trực tràng và phần trên ống hậu môn.",
+        "explanation": "Ruột sau kéo dài từ 1/3 trái kết tràng ngang đến đoạn trên của ống hậu môn. Từ ruột sau phát triển thành kết tràng trái, kết tràng sigma, trực tràng và phần trên ống hậu môn."
+      }
+    ]
+  },
+  {
+    "prompt": "test",
+    "timestamp": "2025-10-22 11:13:12",
+    "num_items": 5,
+    "collections": [
+      "MO_PHOI_-_NGUYEN_TRAN_THANH_NHI_-_CDD49_-_FILE_IN"
+    ],
+    "mcq": [
+      {
+        "question": "MSSV của sinh viên Nguyễn Thị Thanh Nhi là gì?",
+        "options": [
+          "A. 2505092027",
+          "B. DD01 - CĐ49 - NT25",
+          "C. TS. Nguyễn Cao Cường",
+          "D. Không có trong tài liệu"
+        ],
+        "correct": "A. 2505092027",
+        "explanation": "Dựa trên phần 'NHẬN XÉT CỦA GIÁO VIÊN HƯỚNG DẪN', MSSV của Nguyễn Thị Thanh Nhi là 2505092027."
+      },
+      {
+        "question": "Giảng viên hướng dẫn của sinh viên Nguyễn Thị Thanh Nhi là ai?",
+        "options": [
+          "A. Nguyễn Thị Thanh Nhi",
+          "B. TS. Nguyễn Cao Cường",
+          "C. DD01 - CĐ49 - NT25",
+          "D. Không được đề cập"
+        ],
+        "correct": "B. TS. Nguyễn Cao Cường",
+        "explanation": "Dựa trên phần ký tên 'Giảng viên hướng dẫn' ở cuối phiếu nhận xét, người hướng dẫn là TS. Nguyễn Cao Cường."
+      },
+      {
+        "question": "Mục 'CẤU TẠO ĐẠI CƯƠNG CỦA HỆ TIÊU HÓA' nằm ở trang nào theo MỤC LỤC?",
+        "options": [
+          "A. Trang i",
+          "B. Trang 1",
+          "C. Trang 3",
+          "D. Trang ii"
+        ],
+        "correct": "C. Trang 3",
+        "explanation": "Dựa vào MỤC LỤC, mục 'II. CẤU TẠO ĐẠI CƯƠNG CỦA HỆ TIÊU HÓA' nằm ở trang 3."
+      },
+      {
+        "question": "Theo tài liệu, Insulin có tác dụng chính nào đối với glucose máu?",
+        "options": [
+          "A. Làm tăng glucose máu bằng cách tăng dự trữ glycogen",
+          "B. Làm hạ glucose máu bằng cách tăng dự trữ glycogen và tổng hợp lipid",
+          "C. Làm tăng glucose máu nhờ tân tạo glucose",
+          "D. Điều hòa hoạt động tiêu hóa và nội tiết"
+        ],
+        "correct": "B. Làm hạ glucose máu bằng cách tăng dự trữ glycogen và tổng hợp lipid",
+        "explanation": "Dựa trên đoạn 'Nội tiết: các đảo Langerhans tiết hormon điều hòa đường huyết. Insulin làm hạ glucose máu bằng cách tăng dự trữ glycogen và tổng hợp lipid.'"
+      },
+      {
+        "question": "Glucagon có tác dụng gì đối với glucose máu theo tài liệu?",
+        "options": [
+          "A. Làm hạ glucose máu bằng cách tăng dự trữ glycogen",
+          "B. Tăng tổng hợp lipid",
+          "C. Làm tăng glucose máu nhờ tân tạo glucose và phân giải glycogen",
+          "D. Điều hòa đường huyết bằng cách giảm tân tạo glucose"
+        ],
+        "correct": "C. Làm tăng glucose máu nhờ tân tạo glucose và phân giải glycogen",
+        "explanation": "Dựa trên đoạn 'Glucagon có tác dụng ngược lại, làm tăng glucose máu nhờ tân tạo glucose và phân giải glycogen.'"
+      }
+    ],
+    "flashcard": [
+      {
+        "question": "Các đảo Langerhans của tuyến tụy tiết ra những hormone nào?",
+        "options": [
+          "A. Insulin, Glucagon, Somatostatin, Polypeptid tụy",
+          "B. Adrenalin, Noradrenalin, Cortisol",
+          "C. Thyroxin, Calcitonin",
+          "D. Estrogen, Progesterone"
+        ],
+        "correct": "A. Insulin, Glucagon, Somatostatin, Polypeptid tụy",
+        "explanation": "Theo tài liệu, các đảo Langerhans tiết hormon điều hòa đường huyết, bao gồm Insulin, Glucagon, Somatostatin và Polypeptid tụy."
+      },
+      {
+        "question": "Insulin có tác dụng chính nào đối với đường huyết?",
+        "options": [
+          "A. Làm tăng glucose máu bằng cách tân tạo glucose.",
+          "B. Làm hạ glucose máu bằng cách tăng dự trữ glycogen và tổng hợp lipid.",
+          "C. Điều hòa hoạt động tiêu hóa.",
+          "D. Phân giải glycogen."
+        ],
+        "correct": "B. Làm hạ glucose máu bằng cách tăng dự trữ glycogen và tổng hợp lipid.",
+        "explanation": "Insulin làm hạ glucose máu bằng cách tăng dự trữ glycogen và tổng hợp lipid."
+      },
+      {
+        "question": "Glucagon có tác dụng chính nào đối với đường huyết?",
+        "options": [
+          "A. Làm hạ glucose máu bằng cách tăng tổng hợp lipid.",
+          "B. Làm tăng glucose máu nhờ tân tạo glucose và phân giải glycogen.",
+          "C. Điều hòa hoạt động nội tiết.",
+          "D. Tăng dự trữ glycogen."
+        ],
+        "correct": "B. Làm tăng glucose máu nhờ tân tạo glucose và phân giải glycogen.",
+        "explanation": "Glucagon có tác dụng ngược lại (với insulin), làm tăng glucose máu nhờ tân tạo glucose và phân giải glycogen."
+      },
+      {
+        "question": "Theo tài liệu, những hormone nào điều hòa hoạt động tiêu hóa và nội tiết?",
+        "options": [
+          "A. Insulin và Glucagon",
+          "B. Somatostatin và Polypeptid tụy",
+          "C. Adrenalin và Noradrenalin",
+          "D. Thyroxin và Calcitonin"
+        ],
+        "correct": "B. Somatostatin và Polypeptid tụy",
+        "explanation": "Somatostatin và polypeptid tụy điều hòa hoạt động tiêu hóa và nội tiết."
+      },
+      {
+        "question": "Chức năng tổng quát của hệ tiêu hóa được đề cập trong tài liệu là gì?",
+        "options": [
+          "A. Điều hòa đường huyết.",
+          "B. Cung cấp đầy đủ dưỡng chất và năng lượng cho toàn bộ cơ thể.",
+          "C. Tổng hợp lipid.",
+          "D. Phân giải glycogen."
+        ],
+        "correct": "B. Cung cấp đầy đủ dưỡng chất và năng lượng cho toàn bộ cơ thể.",
+        "explanation": "Nhờ sự phối hợp nhịp nhàng của các cơ quan này, hệ tiêu hóa đảm bảo cung cấp đầy đủ dưỡng chất và năng lượng cho toàn bộ cơ thể."
+      }
+    ]
+  },
+  {
+    "prompt": "hihi",
+    "timestamp": "2025-10-22 12:21:28",
+    "num_items": 5,
+    "collections": [
+      "MO_PHOI_-_NGUYEN_TRAN_THANH_NHI_-_CDD49_-_FILE_IN"
+    ],
+    "mcq": [
+      {
+        "question": "Theo phần 'NHẬN XÉT CỦA GIÁO VIÊN HƯỚNG DẪN', sinh viên có Họ và tên là gì?",
+        "options": [
+          "A. Nguyễn Thị Thanh Nhi",
+          "B. Nguyễn Cao Cường",
+          "C. Trần Thị Thu Thủy",
+          "D. Lê Văn An"
+        ],
+        "correct": "A. Nguyễn Thị Thanh Nhi",
+        "explanation": "Trong phần 'NHẬN XÉT CỦA GIÁO VIÊN HƯỚNG DẪN', mục 'Họ và tên sinh viên' ghi rõ 'Nguyễn Thị Thanh Nhi'."
+      },
+      {
+        "question": "Giảng viên hướng dẫn được nhắc đến trong tài liệu là ai?",
+        "options": [
+          "A. Bộ Y tế",
+          "B. Vinmec",
+          "C. TS. Nguyễn Cao Cường",
+          "D. Bệnh viện Đại học Y Dược TP.HCM"
+        ],
+        "correct": "C. TS. Nguyễn Cao Cường",
+        "explanation": "Phần cuối của 'NHẬN XÉT CỦA GIÁO VIÊN HƯỚNG DẪN' ghi rõ tên 'Giảng viên hướng dẫn' là 'TS. Nguyễn Cao Cường'."
+      },
+      {
+        "question": "Theo Mục lục, phần 'MỤC LỤC' nằm ở trang số mấy?",
+        "options": [
+          "A. Trang i",
+          "B. Trang ii",
+          "C. Trang 1",
+          "D. Trang 3"
+        ],
+        "correct": "B. Trang ii",
+        "explanation": "Trong Mục lục, mục 'MỤC LỤC' được chỉ định ở trang 'ii'."
+      },
+      {
+        "question": "Mục '2.1.' trong Mục lục có tiêu đề là gì?",
+        "options": [
+          "A. ĐẶT VẤN ĐỀ",
+          "B. CẤU TẠO ĐẠI CƯƠNG CỦA HỆ TIÊU HÓA",
+          "C. Nguồn gốc phôi thai của hệ tiêu hóa",
+          "D. NHẬN XÉT CỦA GIÁO VIÊN HƯỚNG DẪN"
+        ],
+        "correct": "C. Nguồn gốc phôi thai của hệ tiêu hóa",
+        "explanation": "Mục lục hiển thị '2.1. Nguồn gốc phôi thai của hệ tiêu hóa' ở trang 3."
+      },
+      {
+        "question": "Theo danh mục tài liệu tham khảo, tài liệu của Vinmec có tiêu đề 'Hệ tiêu hóa gồm những cơ quan nào?' được truy cập vào ngày nào?",
+        "options": [
+          "A. 21/09/2023",
+          "B. 21/09/2025",
+          "C. 27/09/2025",
+          "D. 2018"
+        ],
+        "correct": "B. 21/09/2025",
+        "explanation": "Trong danh mục tài liệu tham khảo, tài liệu 'Vinmec (2023). “Hệ tiêu hóa gồm những cơ quan nào?”. Vinmec.' có ghi 'ngày truy cập: 21/09/2025'."
+      }
+    ],
+    "flashcard": [
+      {
+        "question": "Sinh viên nào được nhắc đến trong phần 'NHẬN XÉT CỦA GIÁO VIÊN HƯỚNG DẪN'?",
+        "options": [
+          "A. Nguyễn Cao Cường",
+          "B. Nguyễn Thị Thanh Nhi",
+          "C. Trần Văn An",
+          "D. Lê Thị Bình"
+        ],
+        "correct": "B. Nguyễn Thị Thanh Nhi",
+        "explanation": "Theo phần 'NHẬN XÉT CỦA GIÁO VIÊN HƯỚNG DẪN', Họ và tên sinh viên là Nguyễn Thị Thanh Nhi."
+      },
+      {
+        "question": "Giảng viên hướng dẫn được đề cập trong tài liệu này là ai?",
+        "options": [
+          "A. Nguyễn Thị Thanh Nhi",
+          "B. TS. Nguyễn Cao Cường",
+          "C. Bộ Y tế",
+          "D. Vinmec"
+        ],
+        "correct": "B. TS. Nguyễn Cao Cường",
+        "explanation": "Tên giảng viên hướng dẫn được ghi rõ là TS. Nguyễn Cao Cường."
+      },
+      {
+        "question": "Theo 'MỤC LỤC', mục 'II. CẤU TẠO ĐẠI CƯƠNG CỦA HỆ TIÊU HÓA' nằm ở trang nào?",
+        "options": [
+          "A. Trang i",
+          "B. Trang ii",
+          "C. Trang 1",
+          "D. Trang 3"
+        ],
+        "correct": "D. Trang 3",
+        "explanation": "Mục lục chỉ rõ 'II. CẤU TẠO ĐẠI CƯƠNG CỦA HỆ TIÊU HÓA' bắt đầu từ trang 3."
+      },
+      {
+        "question": "Nguồn tài liệu nào sau đây đề cập đến chủ đề 'Cấu tạo và chức năng của hệ tiêu hóa'?",
+        "options": [
+          "A. Vinmec (2023)",
+          "B. Bệnh viện Đại học Y Dược TP.HCM (2022)",
+          "C. Bộ Y tế (2018)",
+          "D. Dieutri.vn (2013)"
+        ],
+        "correct": "B. Bệnh viện Đại học Y Dược TP.HCM (2022)",
+        "explanation": "Tài liệu tham khảo ghi rõ: 'Bệnh viện Đại học Y Dược TP.HCM (2022). “Cấu tạo và chức năng của hệ tiêu hóa”'."
+      },
+      {
+        "question": "Nguồn tài liệu 'Sinh lý học Y khoa' được xuất bản bởi đơn vị nào vào năm 2018?",
+        "options": [
+          "A. Vinmec",
+          "B. Bệnh viện Đại học Y Dược TP.HCM",
+          "C. Bộ Y tế",
+          "D. Dieutri.vn"
+        ],
+        "correct": "C. Bộ Y tế",
+        "explanation": "Tài liệu tham khảo ghi: 'Bộ Y tế (2018). Sinh lý học Y khoa. Nhà xuất bản Y học, Hà Nội.', cho thấy Bộ Y tế là nguồn chính của tài liệu này."
+      }
+    ]
+  },
+  {
+    "prompt": "yeahh",
+    "timestamp": "2025-10-22 12:34:44",
+    "num_items": 5,
+    "collections": [
+      "MO_PHOI_-_NGUYEN_TRAN_THANH_NHI_-_CDD49_-_FILE_IN"
+    ],
+    "mcq": [
+      {
+        "question": "Theo tài liệu, sinh viên có họ và tên là gì trong phần 'Nhận xét của giáo viên hướng dẫn'?",
+        "options": [
+          "A. TS. Nguyễn Cao Cường",
+          "B. Nguyễn Thị Thanh Nhi",
+          "C. Trần Văn An",
+          "D. Lê Thị Bình"
+        ],
+        "correct": "B. Nguyễn Thị Thanh Nhi",
+        "explanation": "Trong phần 'NHẬN XÉT CỦA GIÁO VIÊN HƯỚNG DẪN', thông tin 'Họ và tên sinh viên : Nguyễn Thị Thanh Nhi' được cung cấp."
+      },
+      {
+        "question": "Dạ dày bắt đầu hình thành từ đâu theo nội dung tài liệu?",
+        "options": [
+          "A. Một đoạn phình ra của ruột giữa",
+          "B. Một đoạn phình ra của ruột sau",
+          "C. Một đoạn phình ra của ruột trước",
+          "D. Gan và tụy"
+        ],
+        "correct": "C. Một đoạn phình ra của ruột trước",
+        "explanation": "Tài liệu nêu rõ: 'Dạ dày bắt đầu hình thành từ một đoạn phình ra của ruột trước'."
+      },
+      {
+        "question": "Trong quá trình phát triển phôi thai, dạ dày xoay lần thứ nhất 90° quanh trục dọc dẫn đến kết quả nào?",
+        "options": [
+          "A. Bờ cong lớn hướng xuống dưới",
+          "B. Bờ cong nhỏ chuyển sang trái",
+          "C. Bờ cong lớn chuyển sang trái và bờ cong nhỏ quay sang phải",
+          "D. Thay đổi vị trí của các mạc treo"
+        ],
+        "correct": "C. Bờ cong lớn chuyển sang trái và bờ cong nhỏ quay sang phải",
+        "explanation": "Tài liệu ghi: 'Lần thứ nhất, dạ dày xoay 90° quanh trục dọc, làm cho bờ cong lớn chuyển sang trái và bờ cong nhỏ quay sang phải'."
+      },
+      {
+        "question": "Tá tràng được hình thành từ những phần nào của ruột?",
+        "options": [
+          "A. Chỉ ruột trước",
+          "B. Chỉ ruột giữa",
+          "C. Cả ruột trước và ruột giữa",
+          "D. Ruột sau và ruột giữa"
+        ],
+        "correct": "C. Cả ruột trước và ruột giữa",
+        "explanation": "Tài liệu cho biết: 'Tá tràng được hình thành từ cả ruột trước và ruột giữa'."
+      },
+      {
+        "question": "Trong quá trình phát triển của tá tràng, lòng tá tràng từng bị bít kín do nguyên nhân nào?",
+        "options": [
+          "A. Sự thoái hóa tế bào theo lập trình",
+          "B. Sự tăng sinh biểu mô nội bì",
+          "C. Sự co thắt của ống tiêu hóa",
+          "D. Sự thay đổi áp lực trong ổ bụng"
+        ],
+        "correct": "B. Sự tăng sinh biểu mô nội bì",
+        "explanation": "Tài liệu viết: 'Trong quá trình phát triển, lòng tá tràng từng bị bít kín do sự tăng sinh biểu mô nội bì, sau đó được tái thông nhờ quá trình thoái hóa tế bào theo lập trình'."
+      }
+    ],
+    "flashcard": [
+      {
+        "question": "Dạ dày bắt đầu hình thành từ đâu trong quá trình phát triển phôi thai?",
+        "options": [
+          "A. Một đoạn phình ra của ruột trước",
+          "B. Một đoạn phình ra của ruột giữa",
+          "C. Một đoạn phình ra của ruột sau",
+          "D. Sự kết hợp của ruột trước và ruột giữa"
+        ],
+        "correct": "A. Một đoạn phình ra của ruột trước",
+        "explanation": "Dạ dày bắt đầu hình thành từ một đoạn phình ra của ruột trước."
+      },
+      {
+        "question": "Trong lần xoay đầu tiên, dạ dày xoay bao nhiêu độ quanh trục dọc?",
+        "options": [
+          "A. 45°",
+          "B. 90°",
+          "C. 180°",
+          "D. 360°"
+        ],
+        "correct": "B. 90°",
+        "explanation": "Lần thứ nhất, dạ dày xoay 90° quanh trục dọc."
+      },
+      {
+        "question": "Kết quả của lần xoay 90° quanh trục dọc của dạ dày là gì?",
+        "options": [
+          "A. Bờ cong lớn chuyển sang phải và bờ cong nhỏ quay sang trái",
+          "B. Bờ cong lớn chuyển sang trái và bờ cong nhỏ quay sang phải",
+          "C. Bờ cong lớn hướng lên trên và bờ cong nhỏ hướng xuống dưới",
+          "D. Bờ cong lớn hướng xuống dưới và bờ cong nhỏ hướng lên trên"
+        ],
+        "correct": "B. Bờ cong lớn chuyển sang trái và bờ cong nhỏ quay sang phải",
+        "explanation": "Lần thứ nhất, dạ dày xoay 90° quanh trục dọc, làm cho bờ cong lớn chuyển sang trái và bờ cong nhỏ quay sang phải."
+      },
+      {
+        "question": "Tá tràng được hình thành từ những phần nào của ruột phôi?",
+        "options": [
+          "A. Chỉ ruột trước",
+          "B. Chỉ ruột giữa",
+          "C. Cả ruột trước và ruột giữa",
+          "D. Ruột sau và ruột giữa"
+        ],
+        "correct": "C. Cả ruột trước và ruột giữa",
+        "explanation": "Tá tràng được hình thành từ cả ruột trước và ruột giữa."
+      },
+      {
+        "question": "Trong quá trình phát triển, lòng tá tràng từng trải qua giai đoạn nào?",
+        "options": [
+          "A. Luôn thông suốt từ đầu đến cuối",
+          "B. Bị phình to bất thường",
+          "C. Bị bít kín do sự tăng sinh biểu mô nội bì",
+          "D. Tách rời khỏi ruột trước và ruột giữa"
+        ],
+        "correct": "C. Bị bít kín do sự tăng sinh biểu mô nội bì",
+        "explanation": "Trong quá trình phát triển, lòng tá tràng từng bị bít kín do sự tăng sinh biểu mô nội bì, sau đó được tái thông nhờ quá trình thoái hóa tế bào theo lập trình."
+      }
+    ]
+  },
+  {
+    "prompt": "heeee",
+    "timestamp": "2025-10-22 12:41:31",
+    "num_items": 5,
+    "collections": [
+      "MO_PHOI_-_NGUYEN_TRAN_THANH_NHI_-_CDD49_-_FILE_IN"
+    ],
+    "mcq": [
+      {
+        "question": "Ai là giảng viên hướng dẫn trong tài liệu này?",
+        "options": [
+          "A. TS. Nguyễn Cao Cường",
+          "B. Nguyễn Thị Thanh Nhi",
+          "C. TS. Lê Văn Minh",
+          "D. ThS. Trần Thị Hoa"
+        ],
+        "correct": "A. TS. Nguyễn Cao Cường",
+        "explanation": "Theo phần 'NHẬN XÉT CỦA GIÁO VIÊN HƯỚNG DẪN', giảng viên hướng dẫn là TS. Nguyễn Cao Cường."
+      },
+      {
+        "question": "Dạ dày bắt đầu hình thành từ cấu trúc phôi thai nào?",
+        "options": [
+          "A. Một đoạn phình ra của ruột trước",
+          "B. Ruột giữa",
+          "C. Ruột sau",
+          "D. Ống thần kinh"
+        ],
+        "correct": "A. Một đoạn phình ra của ruột trước",
+        "explanation": "Tài liệu ghi rõ: 'Dạ dày bắt đầu hình thành từ một đoạn phình ra của ruột trước.'"
+      },
+      {
+        "question": "Trong lần xoay thứ nhất của dạ dày, điều gì đã xảy ra?",
+        "options": [
+          "A. Dạ dày xoay 90° quanh trục dọc, làm cho bờ cong lớn chuyển sang trái và bờ cong nhỏ quay sang phải.",
+          "B. Dạ dày xoay nhẹ theo trục trước – sau, khiến bờ cong lớn hướng xuống dưới.",
+          "C. Dạ dày phát triển thành hình chữ C và bị đẩy lệch sang phải.",
+          "D. Lòng dạ dày bị bít kín do tăng sinh biểu mô nội bì."
+        ],
+        "correct": "A. Dạ dày xoay 90° quanh trục dọc, làm cho bờ cong lớn chuyển sang trái và bờ cong nhỏ quay sang phải.",
+        "explanation": "Tài liệu nêu: 'Lần thứ nhất, dạ dày xoay 90° quanh trục dọc, làm cho bờ cong lớn chuyển sang trái và bờ cong nhỏ quay sang phải.'"
+      },
+      {
+        "question": "Tá tràng được hình thành từ những cấu trúc phôi thai nào?",
+        "options": [
+          "A. Cả ruột trước và ruột giữa",
+          "B. Chỉ ruột trước",
+          "C. Chỉ ruột giữa",
+          "D. Ruột sau"
+        ],
+        "correct": "A. Cả ruột trước và ruột giữa",
+        "explanation": "Theo tài liệu: 'Tá tràng được hình thành từ cả ruột trước và ruột giữa.'"
+      },
+      {
+        "question": "Lòng tá tràng được tái thông nhờ quá trình nào?",
+        "options": [
+          "A. Quá trình thoái hóa tế bào theo lập trình",
+          "B. Sự co giãn của cơ trơn",
+          "C. Sự di chuyển của các tế bào thần kinh",
+          "D. Quá trình phân chia tế bào không kiểm soát"
+        ],
+        "correct": "A. Quá trình thoái hóa tế bào theo lập trình",
+        "explanation": "Tài liệu mô tả: 'lòng tá tràng từng bị bít kín do sự tăng sinh biểu mô nội bì, sau đó được tái thông nhờ quá trình thoái hóa tế bào theo lập trình.'"
+      }
+    ],
+    "flashcard": [
+      {
+        "question": "Dạ dày bắt đầu hình thành từ phần nào của ruột?",
+        "options": [
+          "A. Ruột trước",
+          "B. Ruột giữa",
+          "C. Ruột sau",
+          "D. Thực quản"
+        ],
+        "correct": "A. Ruột trước",
+        "explanation": "Dạ dày bắt đầu hình thành từ một đoạn phình ra của ruột trước."
+      },
+      {
+        "question": "Trong quá trình phát triển, dạ dày trải qua bao nhiêu lần xoay?",
+        "options": [
+          "A. Một lần",
+          "B. Hai lần",
+          "C. Ba lần",
+          "D. Không xoay"
+        ],
+        "correct": "B. Hai lần",
+        "explanation": "Quá trình phát triển của dạ dày đặc biệt ở chỗ nó trải qua hai lần xoay."
+      },
+      {
+        "question": "Trong lần xoay thứ nhất của dạ dày, bờ cong lớn chuyển sang hướng nào?",
+        "options": [
+          "A. Sang trái",
+          "B. Sang phải",
+          "C. Lên trên",
+          "D. Xuống dưới"
+        ],
+        "correct": "A. Sang trái",
+        "explanation": "Lần thứ nhất, dạ dày xoay 90° quanh trục dọc, làm cho bờ cong lớn chuyển sang trái và bờ cong nhỏ quay sang phải."
+      },
+      {
+        "question": "Tá tràng được hình thành từ những phần nào của ruột?",
+        "options": [
+          "A. Chỉ ruột trước",
+          "B. Chỉ ruột giữa",
+          "C. Cả ruột trước và ruột giữa",
+          "D. Ruột sau và ruột giữa"
+        ],
+        "correct": "C. Cả ruột trước và ruột giữa",
+        "explanation": "Tá tràng được hình thành từ cả ruột trước và ruột giữa."
+      },
+      {
+        "question": "Ban đầu, tá tràng có hình dạng như thế nào trước khi phát triển thành hình chữ C?",
+        "options": [
+          "A. Một ống thẳng",
+          "B. Một hình tròn",
+          "C. Một hình tam giác",
+          "D. Một hình chữ S"
+        ],
+        "correct": "A. Một ống thẳng",
+        "explanation": "Ban đầu là một ống thẳng, tá tràng dần phát triển thành hình chữ C và bị đẩy lệch sang phải do sự xoay của dạ dày."
+      }
+    ]
+  },
+  {
+    "prompt": "yes",
+    "timestamp": "2025-10-22 12:44:17",
+    "num_items": 5,
+    "collections": [
+      "MO_PHOI_-_NGUYEN_TRAN_THANH_NHI_-_CDD49_-_FILE_IN"
+    ],
+    "mcq": [
+      {
+        "question": "Giảng viên hướng dẫn của sinh viên Nguyễn Thị Thanh Nhi là ai?",
+        "options": [
+          "A. TS. Nguyễn Cao Cường",
+          "B. TS. Lê Thị Mai",
+          "C. ThS. Trần Văn Hùng",
+          "D. PGS.TS. Phạm Minh Đức"
+        ],
+        "correct": "A. TS. Nguyễn Cao Cường",
+        "explanation": "Theo phần 'NHẬN XÉT CỦA GIÁO VIÊN HƯỚNG DẪN', Giảng viên hướng dẫn là TS. Nguyễn Cao Cường."
+      },
+      {
+        "question": "Quai ruột nguyên phát từ ruột giữa thoát vị tạm thời ra ngoài ổ bụng qua cuống rốn vào tuần thứ mấy?",
+        "options": [
+          "A. Tuần thứ 10",
+          "B. Tuần thứ 6",
+          "C. Tuần thứ 8",
+          "D. Tuần thứ 12"
+        ],
+        "correct": "B. Tuần thứ 6",
+        "explanation": "Theo mục '2.2.2. Ruột giữa', quai ruột nguyên phát thoát vị tạm thời ra ngoài ổ bụng qua cuống rốn ở tuần thứ 6."
+      },
+      {
+        "question": "Ruột giữa xoay bao nhiêu độ và theo chiều nào quanh trục động mạch mạc treo tràng trên trước khi trở về ổ bụng?",
+        "options": [
+          "A. 180° theo chiều kim đồng hồ",
+          "B. 270° ngược chiều kim đồng hồ",
+          "C. 90° theo chiều kim đồng hồ",
+          "D. 360° ngược chiều kim đồng hồ"
+        ],
+        "correct": "B. 270° ngược chiều kim đồng hồ",
+        "explanation": "Theo mục '2.2.2. Ruột giữa', quai ruột nguyên phát xoay 270° ngược chiều kim đồng hồ quanh trục động mạch mạc treo tràng trên."
+      },
+      {
+        "question": "Cơ quan nào sau đây phát triển từ ruột giữa?",
+        "options": [
+          "A. Kết tràng trái",
+          "B. Trực tràng",
+          "C. Hỗng tràng",
+          "D. Phần trên của ống hậu môn"
+        ],
+        "correct": "C. Hỗng tràng",
+        "explanation": "Theo mục '2.2.2. Ruột giữa', từ ruột giữa sẽ phát triển thành đoạn xa của tá tràng, hỗng tràng, hồi tràng, manh tràng, ruột thừa, kết tràng lên và 2/3 phải kết tràng ngang. Các lựa chọn A, B, D phát triển từ ruột sau."
+      },
+      {
+        "question": "Nếu quá trình xoay của ruột giữa bất thường, có thể dẫn đến dị tật nào?",
+        "options": [
+          "A. Hẹp môn vị bẩm sinh",
+          "B. Viêm ruột thừa cấp",
+          "C. Ruột quay bất toàn",
+          "D. Tắc ruột do bã thức ăn"
+        ],
+        "correct": "C. Ruột quay bất toàn",
+        "explanation": "Theo mục '2.2.2. Ruột giữa', nếu quá trình xoay bất thường có thể dẫn đến dị tật như ruột quay bất toàn, xoắn ruột hay thoát vị rốn bẩm sinh."
+      }
+    ],
+    "flashcard": [
+      {
+        "question": "Những cấu trúc nào sau đây phát triển từ ruột giữa?",
+        "options": [
+          "A. Hỗng tràng, hồi tràng, manh tràng.",
+          "B. Thực quản, dạ dày, tá tràng đoạn gần.",
+          "C. Kết tràng trái, kết tràng sigma, trực tràng.",
+          "D. Gan, tụy, túi mật."
+        ],
+        "correct": "A. Hỗng tràng, hồi tràng, manh tràng.",
+        "explanation": "Từ ruột giữa sẽ phát triển thành đoạn xa của tá tràng, hỗng tràng, hồi tràng, manh tràng, ruột thừa, kết tràng lên và 2/3 phải kết tràng ngang."
+      },
+      {
+        "question": "Quai ruột nguyên phát từ ruột giữa xoay bao nhiêu độ và theo chiều nào?",
+        "options": [
+          "A. 90° cùng chiều kim đồng hồ.",
+          "B. 180° ngược chiều kim đồng hồ.",
+          "C. 270° ngược chiều kim đồng hồ.",
+          "D. 360° cùng chiều kim đồng hồ."
+        ],
+        "correct": "C. 270° ngược chiều kim đồng hồ.",
+        "explanation": "Đặc điểm nổi bật của ruột giữa là tạo thành quai ruột nguyên phát, xoay 270° ngược chiều kim đồng hồ quanh trục động mạch mạc treo tràng trên."
+      },
+      {
+        "question": "Ruột giữa thoát vị tạm thời ra ngoài ổ bụng và trở về ổ bụng lần lượt vào khoảng tuần thứ mấy của thai kỳ?",
+        "options": [
+          "A. Thoát vị tuần thứ 4, trở về tuần thứ 8.",
+          "B. Thoát vị tuần thứ 6, trở về tuần thứ 10.",
+          "C. Thoát vị tuần thứ 8, trở về tuần thứ 12.",
+          "D. Thoát vị tuần thứ 5, trở về tuần thứ 9."
+        ],
+        "correct": "B. Thoát vị tuần thứ 6, trở về tuần thứ 10.",
+        "explanation": "Ruột giữa thoát vị tạm thời ra ngoài ổ bụng qua cuống rốn ở tuần thứ 6, rồi sau đó trở về ổ bụng vào tuần thứ 10."
+      },
+      {
+        "question": "Dị tật nào sau đây có thể xảy ra nếu quá trình xoay của ruột giữa bất thường?",
+        "options": [
+          "A. Hẹp môn vị bẩm sinh.",
+          "B. Ruột quay bất toàn, xoắn ruột, thoát vị rốn bẩm sinh.",
+          "C. Tắc nghẽn thực quản.",
+          "D. Teo tá tràng."
+        ],
+        "correct": "B. Ruột quay bất toàn, xoắn ruột, thoát vị rốn bẩm sinh.",
+        "explanation": "Nếu quá trình xoay bất thường có thể dẫn đến dị tật như ruột quay bất toàn, xoắn ruột hay thoát vị rốn bẩm sinh."
+      },
+      {
+        "question": "Ruột sau phát triển thành những cấu trúc nào?",
+        "options": [
+          "A. Đoạn xa tá tràng, hỗng tràng, hồi tràng.",
+          "B. Kết tràng trái, kết tràng sigma, trực tràng và phần trên ống hậu môn.",
+          "C. Thực quản, dạ dày, tá tràng đoạn gần.",
+          "D. Manh tràng, ruột thừa, kết tràng lên."
+        ],
+        "correct": "B. Kết tràng trái, kết tràng sigma, trực tràng và phần trên ống hậu môn.",
+        "explanation": "Từ ruột sau phát triển thành kết tràng trái, kết tràng sigma, trực tràng và phần trên ống hậu môn."
+      }
+    ]
+  }
+]
